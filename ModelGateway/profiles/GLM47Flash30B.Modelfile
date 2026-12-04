@@ -1,0 +1,9 @@
+# Report comparison: same context/output/sampling budget as Qwen3-Coder.
+# GLM's default thinking mode remains enabled.
+FROM glm-4.7-flash:q4_K_M
+PARAMETER num_ctx 65536
+PARAMETER num_predict 8192
+PARAMETER temperature 0.7
+PARAMETER top_p 0.8
+PARAMETER top_k 20
+PARAMETER repeat_penalty 1.05

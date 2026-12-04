@@ -1,0 +1,8 @@
+.git
+.secrets
+**/__pycache__
+**/.pytest_cache
+**/.venv
+**/*.db
+**/*.jsonl
+**/*.egg-info

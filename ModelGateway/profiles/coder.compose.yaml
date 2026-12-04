@@ -1,0 +1,4 @@
+# Dedicated image; does not replace the running experiment's agent image.
+services:
+  agent:
+    image: sbomgate-coder-agent

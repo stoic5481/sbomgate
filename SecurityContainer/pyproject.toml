@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbomgate"
+version = "0.1.0"
+description = "Agent-agnostic SBOM dependency approval manager"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["packaging>=24"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+sbomgate = "cli.main:main"
+sbomgate-broker = "broker.cli:main"
+
+[tool.setuptools]
+packages = ["manager", "sbom", "packages", "validation", "audit", "scanning", "cli", "broker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "../DevelopmentContainer/client"]
+markers = ["integration: requires locally installed external tools or network access"]

@@ -1,0 +1,11 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:12345678-1234-5678-1234-567812345678",
+  "version": 7,
+  "metadata": {"authors": [{"name": "Test Author"}]},
+  "components": [
+    {"type": "library", "name": "requests", "version": "2.32.5", "purl": "pkg:pypi/requests@2.32.5"}
+  ]
+}
+

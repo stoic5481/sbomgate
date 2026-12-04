@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbomgate-client"
+version = "0.1.0"
+description = "Request-only pip client for the sbomgate broker"
+requires-python = ">=3.11"
+dependencies = ["packaging>=24"]
+
+[project.scripts]
+sbomgate-install = "sbomgate_client.client:main"
+sbomgate-pip = "sbomgate_client.pip_shim:main"
+
+[tool.setuptools]
+packages = ["sbomgate_client"]

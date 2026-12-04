@@ -1,0 +1,21 @@
+[sbom]
+path = "./bom.json"
+format = "cyclonedx"
+
+[audit]
+path = "./audit.jsonl"
+
+[approvals]
+database = "./approvals.db"
+
+[scanner]
+enabled = true
+command = "guarddog"
+timeout_seconds = 120
+findings_handling = "require_approval"
+fail_closed = true
+max_evidence_age_seconds = 86400
+
+[policy]
+new_dependencies_require_approval = true
+block_missing_packages = true

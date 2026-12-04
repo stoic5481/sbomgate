@@ -1,0 +1,8 @@
+# Authentication is supplied interactively by the engineer, never baked in.
+cli_auth_credentials_store = "file"
+# This image is externally restricted by Docker; do not use these defaults on the host.
+approval_policy = "never"
+sandbox_mode = "danger-full-access"
+web_search = "disabled"
+
+# Docker enforces network/volume boundaries; sbomgate controls package authorization.

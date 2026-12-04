@@ -1,0 +1,3 @@
+# Shares all budgets and weights with the thinking profile.
+# Thinking is disabled per request via reasoning_effort=none.
+FROM sbomgate-glm-4.7-flash:30b-64k

@@ -1,0 +1,12 @@
+[broker]
+state = "/state"
+environments = "/environments"
+project = "demo-project"
+agent_token_file = "/run/secrets/agent_token"
+
+[scanner]
+enabled = true
+command = "guarddog"
+timeout_seconds = 120
+# Findings and scanner failures are evidence for the human, never automatic denials.
+max_evidence_age_seconds = 86400

@@ -1,0 +1,15 @@
+{
+  "name": "Isolated engineering agent",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "agent",
+  "runServices": ["broker", "model-gateway", "agent"],
+  "workspaceFolder": "/workspace",
+  "remoteUser": "agent",
+  "shutdownAction": "none",
+  "overrideCommand": false,
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-python.vscode-pylance"]
+    }
+  }
+}
