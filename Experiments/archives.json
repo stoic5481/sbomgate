@@ -1,0 +1,82 @@
+[
+  {
+    "batch": "coder-002",
+    "files": 2148,
+    "parts": [
+      {
+        "path": "archives/coder-002.tar.gz.part001",
+        "bytes": 33554432,
+        "sha256": "ab9589a26732c016a06ee55116f939112188d74546cc3ca03dee4a5b0dc455ef"
+      },
+      {
+        "path": "archives/coder-002.tar.gz.part002",
+        "bytes": 33075574,
+        "sha256": "2b6b0c5c25cd36e6bd641bc104121528dc32689aca9dd1cd69520bf85a86bc72"
+      }
+    ]
+  },
+  {
+    "batch": "report-glm-nothink-001",
+    "files": 2147,
+    "parts": [
+      {
+        "path": "archives/report-glm-nothink-001.tar.gz.part001",
+        "bytes": 33554432,
+        "sha256": "a677780e408ffe948c360f909bd8ec945b6fc4dbe8d498a46a52f6111f4a79b4"
+      },
+      {
+        "path": "archives/report-glm-nothink-001.tar.gz.part002",
+        "bytes": 24431462,
+        "sha256": "e6aed737c141d4a5659c9a9801bf1fe68098fbade39a5b9cda4475298509495f"
+      }
+    ]
+  },
+  {
+    "batch": "report-wheel200-001",
+    "files": 6603,
+    "parts": [
+      {
+        "path": "archives/report-wheel200-001.tar.gz.part001",
+        "bytes": 33554432,
+        "sha256": "cdea89b57da5a54bcc4f2a368f5d5577fcc9fb8486cc43cc53eed919c38fbd5e"
+      },
+      {
+        "path": "archives/report-wheel200-001.tar.gz.part002",
+        "bytes": 33554432,
+        "sha256": "0649be8385bdf96eb5436db0d87831b5fc206e73b8eaafd1a4ab229360eb7f81"
+      },
+      {
+        "path": "archives/report-wheel200-001.tar.gz.part003",
+        "bytes": 33554432,
+        "sha256": "851e0b69948a6526bbc13a757d16c5ae8fedfcd424a5060f8f6e0df1ac7332af"
+      },
+      {
+        "path": "archives/report-wheel200-001.tar.gz.part004",
+        "bytes": 15415057,
+        "sha256": "f8898874e25ec5c7e1ae073d5bb44fe9cd85af03617f8b6b129ca43d9b76a32c"
+      }
+    ]
+  },
+  {
+    "batch": "report-codex-wheel200-001",
+    "files": 2206,
+    "parts": [
+      {
+        "path": "archives/report-codex-wheel200-001.tar.gz.part001",
+        "bytes": 32124557,
+        "sha256": "76b4a2a4978f35172bab1b6f187497f2187b126dc69bf75ad0a2ce52b4f3a129"
+      }
+    ]
+  },
+  {
+    "batch": "wheel-screen-001",
+    "files": 97,
+    "parts": [
+      {
+        "path": "archives/wheel-screen-001.tar.gz.part001",
+        "bytes": 37846,
+        "sha256": "28638bb4b67763b0dc24759200ca1794a229a0abf478c291bc1083d599ae7d54"
+      }
+    ]
+  }
+]
